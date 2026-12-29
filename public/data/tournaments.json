@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "name": "Yangon Junior Open 2026",
+        "start_date": "2026-01-05",
+        "end_date": "2026-01-10"
+    },
+    {
+        "id": 2,
+        "name": "Mandalay Tennis Championship 2026",
+        "start_date": "2026-01-15",
+        "end_date": "2026-01-18"
+    },
+    {
+        "id": 3,
+        "name": "Naypyidaw Junior Cup 2026",
+        "start_date": "2026-01-22",
+        "end_date": "2026-01-25"
+    },
+    {
+        "id": 4,
+        "name": "Bago Junior Invitational 2026",
+        "start_date": "2026-01-07",
+        "end_date": "2026-01-10"
+    },
+    {
+        "id": 5,
+        "name": "Taunggyi Junior Open 2026",
+        "start_date": "2026-01-08",
+        "end_date": "2026-01-11"
+    },
+    {
+        "id": 6,
+        "name": "Pathein Junior Challenge 2026",
+        "start_date": "2026-01-14",
+        "end_date": "2026-01-17"
+    },
+    {
+        "id": 7,
+        "name": "Mawlamyine Junior Open 2026",
+        "start_date": "2026-01-15",
+        "end_date": "2026-01-18"
+    },
+    {
+        "id": 8,
+        "name": "Meiktila Junior Trophy 2026",
+        "start_date": "2026-01-20",
+        "end_date": "2026-01-24"
+    },
+    {
+        "id": 9,
+        "name": "Pyin Oo Lwin Junior Cup 2026",
+        "start_date": "2026-01-21",
+        "end_date": "2026-01-25"
+    }
+]

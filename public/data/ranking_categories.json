@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "U18",
+        "min_age": 0,
+        "max_age": 18
+    },
+    {
+        "id": 2,
+        "name": "U16",
+        "min_age": 0,
+        "max_age": 16
+    },
+    {
+        "id": 3,
+        "name": "U14",
+        "min_age": 0,
+        "max_age": 14
+    }
+]

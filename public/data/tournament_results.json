@@ -1,0 +1,842 @@
+[
+    {
+        "id": 1,
+        "tournament_id": 1,
+        "player_id": 1,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 2,
+        "tournament_id": 1,
+        "player_id": 2,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 3,
+        "tournament_id": 1,
+        "player_id": 3,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 4,
+        "tournament_id": 2,
+        "player_id": 1,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 5,
+        "tournament_id": 2,
+        "player_id": 4,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 6,
+        "tournament_id": 3,
+        "player_id": 5,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 7,
+        "tournament_id": 3,
+        "player_id": 6,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 8,
+        "tournament_id": 2,
+        "player_id": 2,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 125
+    },
+    {
+        "id": 9,
+        "tournament_id": 3,
+        "player_id": 1,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 10,
+        "tournament_id": 4,
+        "player_id": 27,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 11,
+        "tournament_id": 4,
+        "player_id": 28,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 12,
+        "tournament_id": 4,
+        "player_id": 29,
+        "category_id": 1,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 13,
+        "tournament_id": 6,
+        "player_id": 28,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 14,
+        "tournament_id": 6,
+        "player_id": 29,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 15,
+        "tournament_id": 6,
+        "player_id": 27,
+        "category_id": 1,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 16,
+        "tournament_id": 8,
+        "player_id": 29,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 17,
+        "tournament_id": 8,
+        "player_id": 27,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 18,
+        "tournament_id": 8,
+        "player_id": 28,
+        "category_id": 1,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 19,
+        "tournament_id": 5,
+        "player_id": 7,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 20,
+        "tournament_id": 5,
+        "player_id": 8,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 21,
+        "tournament_id": 5,
+        "player_id": 9,
+        "category_id": 1,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 22,
+        "tournament_id": 5,
+        "player_id": 10,
+        "category_id": 1,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 23,
+        "tournament_id": 7,
+        "player_id": 8,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 24,
+        "tournament_id": 7,
+        "player_id": 9,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 25,
+        "tournament_id": 7,
+        "player_id": 10,
+        "category_id": 1,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 26,
+        "tournament_id": 7,
+        "player_id": 7,
+        "category_id": 1,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 27,
+        "tournament_id": 9,
+        "player_id": 9,
+        "category_id": 1,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 28,
+        "tournament_id": 9,
+        "player_id": 10,
+        "category_id": 1,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 29,
+        "tournament_id": 9,
+        "player_id": 7,
+        "category_id": 1,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 30,
+        "tournament_id": 9,
+        "player_id": 8,
+        "category_id": 1,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 31,
+        "tournament_id": 4,
+        "player_id": 30,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 32,
+        "tournament_id": 4,
+        "player_id": 31,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 33,
+        "tournament_id": 4,
+        "player_id": 32,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 34,
+        "tournament_id": 4,
+        "player_id": 33,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 35,
+        "tournament_id": 4,
+        "player_id": 34,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 36,
+        "tournament_id": 6,
+        "player_id": 31,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 37,
+        "tournament_id": 6,
+        "player_id": 32,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 38,
+        "tournament_id": 6,
+        "player_id": 33,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 39,
+        "tournament_id": 6,
+        "player_id": 34,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 40,
+        "tournament_id": 6,
+        "player_id": 30,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 41,
+        "tournament_id": 8,
+        "player_id": 32,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 42,
+        "tournament_id": 8,
+        "player_id": 33,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 43,
+        "tournament_id": 8,
+        "player_id": 34,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 44,
+        "tournament_id": 8,
+        "player_id": 30,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 45,
+        "tournament_id": 8,
+        "player_id": 31,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 46,
+        "tournament_id": 4,
+        "player_id": 11,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 47,
+        "tournament_id": 4,
+        "player_id": 13,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 48,
+        "tournament_id": 4,
+        "player_id": 15,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 49,
+        "tournament_id": 4,
+        "player_id": 17,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 50,
+        "tournament_id": 4,
+        "player_id": 19,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 51,
+        "tournament_id": 4,
+        "player_id": 21,
+        "category_id": 2,
+        "final_position": 6,
+        "points_earned": 25
+    },
+    {
+        "id": 52,
+        "tournament_id": 5,
+        "player_id": 12,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 53,
+        "tournament_id": 5,
+        "player_id": 14,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 54,
+        "tournament_id": 5,
+        "player_id": 16,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 55,
+        "tournament_id": 5,
+        "player_id": 18,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 56,
+        "tournament_id": 5,
+        "player_id": 20,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 57,
+        "tournament_id": 5,
+        "player_id": 22,
+        "category_id": 2,
+        "final_position": 6,
+        "points_earned": 25
+    },
+    {
+        "id": 58,
+        "tournament_id": 6,
+        "player_id": 13,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 59,
+        "tournament_id": 6,
+        "player_id": 15,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 60,
+        "tournament_id": 6,
+        "player_id": 17,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 61,
+        "tournament_id": 6,
+        "player_id": 19,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 62,
+        "tournament_id": 6,
+        "player_id": 21,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 63,
+        "tournament_id": 6,
+        "player_id": 11,
+        "category_id": 2,
+        "final_position": 6,
+        "points_earned": 25
+    },
+    {
+        "id": 64,
+        "tournament_id": 7,
+        "player_id": 14,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 65,
+        "tournament_id": 7,
+        "player_id": 16,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 66,
+        "tournament_id": 7,
+        "player_id": 18,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 67,
+        "tournament_id": 7,
+        "player_id": 20,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 68,
+        "tournament_id": 7,
+        "player_id": 22,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 69,
+        "tournament_id": 7,
+        "player_id": 12,
+        "category_id": 2,
+        "final_position": 6,
+        "points_earned": 25
+    },
+    {
+        "id": 70,
+        "tournament_id": 8,
+        "player_id": 15,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 71,
+        "tournament_id": 8,
+        "player_id": 17,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 72,
+        "tournament_id": 8,
+        "player_id": 19,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 73,
+        "tournament_id": 8,
+        "player_id": 21,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 74,
+        "tournament_id": 8,
+        "player_id": 11,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 75,
+        "tournament_id": 8,
+        "player_id": 13,
+        "category_id": 2,
+        "final_position": 6,
+        "points_earned": 25
+    },
+    {
+        "id": 76,
+        "tournament_id": 9,
+        "player_id": 16,
+        "category_id": 2,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 77,
+        "tournament_id": 9,
+        "player_id": 18,
+        "category_id": 2,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 78,
+        "tournament_id": 9,
+        "player_id": 20,
+        "category_id": 2,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 79,
+        "tournament_id": 9,
+        "player_id": 22,
+        "category_id": 2,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 80,
+        "tournament_id": 9,
+        "player_id": 12,
+        "category_id": 2,
+        "final_position": 5,
+        "points_earned": 30
+    },
+    {
+        "id": 81,
+        "tournament_id": 9,
+        "player_id": 14,
+        "category_id": 2,
+        "final_position": 6,
+        "points_earned": 25
+    },
+    {
+        "id": 82,
+        "tournament_id": 4,
+        "player_id": 35,
+        "category_id": 3,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 83,
+        "tournament_id": 4,
+        "player_id": 36,
+        "category_id": 3,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 84,
+        "tournament_id": 4,
+        "player_id": 37,
+        "category_id": 3,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 85,
+        "tournament_id": 4,
+        "player_id": 38,
+        "category_id": 3,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 86,
+        "tournament_id": 6,
+        "player_id": 36,
+        "category_id": 3,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 87,
+        "tournament_id": 6,
+        "player_id": 37,
+        "category_id": 3,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 88,
+        "tournament_id": 6,
+        "player_id": 38,
+        "category_id": 3,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 89,
+        "tournament_id": 6,
+        "player_id": 35,
+        "category_id": 3,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 90,
+        "tournament_id": 8,
+        "player_id": 37,
+        "category_id": 3,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 91,
+        "tournament_id": 8,
+        "player_id": 38,
+        "category_id": 3,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 92,
+        "tournament_id": 8,
+        "player_id": 35,
+        "category_id": 3,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 93,
+        "tournament_id": 8,
+        "player_id": 36,
+        "category_id": 3,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 94,
+        "tournament_id": 5,
+        "player_id": 23,
+        "category_id": 3,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 95,
+        "tournament_id": 5,
+        "player_id": 24,
+        "category_id": 3,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 96,
+        "tournament_id": 5,
+        "player_id": 25,
+        "category_id": 3,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 97,
+        "tournament_id": 5,
+        "player_id": 26,
+        "category_id": 3,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 98,
+        "tournament_id": 7,
+        "player_id": 24,
+        "category_id": 3,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 99,
+        "tournament_id": 7,
+        "player_id": 25,
+        "category_id": 3,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 100,
+        "tournament_id": 7,
+        "player_id": 26,
+        "category_id": 3,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 101,
+        "tournament_id": 7,
+        "player_id": 23,
+        "category_id": 3,
+        "final_position": 4,
+        "points_earned": 40
+    },
+    {
+        "id": 102,
+        "tournament_id": 9,
+        "player_id": 25,
+        "category_id": 3,
+        "final_position": 1,
+        "points_earned": 100
+    },
+    {
+        "id": 103,
+        "tournament_id": 9,
+        "player_id": 26,
+        "category_id": 3,
+        "final_position": 2,
+        "points_earned": 75
+    },
+    {
+        "id": 104,
+        "tournament_id": 9,
+        "player_id": 23,
+        "category_id": 3,
+        "final_position": 3,
+        "points_earned": 50
+    },
+    {
+        "id": 105,
+        "tournament_id": 9,
+        "player_id": 24,
+        "category_id": 3,
+        "final_position": 4,
+        "points_earned": 40
+    }
+]

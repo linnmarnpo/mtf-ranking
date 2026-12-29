@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "week_date": "2026-01-12",
+        "status": "published",
+        "published_at": "2026-01-12T09:00:00Z"
+    },
+    {
+        "id": 2,
+        "week_date": "2026-01-19",
+        "status": "published",
+        "published_at": "2026-01-19T09:00:00Z"
+    },
+    {
+        "id": 3,
+        "week_date": "2026-01-26",
+        "status": "published",
+        "published_at": "2026-01-26T09:00:00Z"
+    },
+    {
+        "id": 4,
+        "week_date": "2026-02-02",
+        "status": "draft",
+        "published_at": null
+    }
+]
