@@ -42,6 +42,10 @@ export interface RankingRow extends PlayerRanking {
   player: Player;
 }
 
+export interface WeeklyRankingRow extends RankingRow {
+  pointDifference: number | null;
+}
+
 export interface Tournament {
   id: number;
   name: string;

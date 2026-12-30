@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { filterRankings, getDefaultFilters } from '../src/utils/rankingFilters.ts';
+import { addWeeklyPointDifferences, filterRankings, getDefaultFilters } from '../src/utils/rankingFilters.ts';
 
 const categories = [
   { id: 1, name: 'U18', min_age: 0, max_age: 18 },
@@ -46,4 +46,30 @@ test('prefers selected category for duplicate players and ignores other weeks', 
 
 test('defaults select U16 and the first supplied week', () => {
   assert.deepEqual(getDefaultFilters(categories, weeks), { gender: 'Male', categoryId: 2, rankingWeekId: 3, search: '' });
+});
+
+test('compares with the previous published week, including unchanged and missing scores', () => {
+  const allWeeks = [
+    { id: 4, week_date: '2026-02-02', status: 'draft' },
+    ...weeks,
+    { id: 1, week_date: '2026-01-12', status: 'published' },
+    { id: 2, week_date: '2026-01-19', status: 'published' },
+  ];
+  const allPlayers = [...players,
+    { id: 5, full_name: 'New Player', date_of_birth: '2010-01-01', gender: 'Male' },
+  ];
+  const rankings = [
+    ranking(1, 1, 100, 1, 2), ranking(2, 2, 80, 1, 2), ranking(3, 3, 50, 1, 2),
+    ranking(4, 1, 120), ranking(5, 2, 60), ranking(6, 3, 50), ranking(7, 5, 30),
+    ranking(8, 1, 999, 1, 4),
+  ];
+  // Use an age range that includes all four male players on both dates.
+  const allCategories = [{ id: 1, name: 'All', min_age: 0, max_age: 30 }];
+  const rows = filterRankings(allPlayers, rankings, allCategories, allWeeks, filters);
+  const differences = addWeeklyPointDifferences(rows, allPlayers, rankings, allCategories, allWeeks, filters);
+  assert.deepEqual(differences.map(row => [row.player_id, row.pointDifference]), [[1, 20], [2, -20], [3, 0], [5, null]]);
+  const firstFilters = { ...filters, rankingWeekId: 1 };
+  const firstRows = filterRankings(allPlayers, rankings, allCategories, allWeeks, firstFilters);
+  assert.ok(addWeeklyPointDifferences(firstRows, allPlayers, rankings, allCategories, allWeeks, firstFilters)
+    .every(row => row.pointDifference === null));
 });

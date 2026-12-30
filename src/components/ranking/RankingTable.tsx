@@ -3,11 +3,11 @@ import { useState } from 'react';
 import { useReducedMotion } from 'motion/react';
 import { RankingPlayerRow } from './RankingPlayerRow';
 import { useScrollPreservation } from '../../hooks/useScrollPreservation';
-import type { RankingFilters, RankingRow, RankingWeek } from '../../types/ranking';
+import type { RankingFilters, WeeklyRankingRow, RankingWeek } from '../../types/ranking';
 import { Pagination } from './Pagination';
 
 interface RankingTableProps {
-  rows: RankingRow[];
+  rows: WeeklyRankingRow[];
   categoryName?: string;
   gender: RankingFilters['gender'];
   week?: RankingWeek;
@@ -91,6 +91,7 @@ export const RankingTable = ({
               <tr className="bg-brand/15 text-xs font-semibold text-brand-dark">
                 <th scope="col" className="w-16 py-3 pl-6 pr-2">#</th>
                 <th scope="col" className="px-4 py-3">Player</th>
+                <th scope="col" className="px-4 py-3" />
                 <th scope="col" className="w-32 px-4 py-3 text-right">Player born</th>
                 <th scope="col" className="w-32 py-3 pl-4 pr-6 text-right">Points</th>
               </tr>
@@ -106,6 +107,9 @@ export const RankingTable = ({
                       <div className="h-3.5 w-40 rounded bg-slate-200" />
                     </td>
                     <td className="px-4 py-3 text-right">
+                      <div className="ml-auto h-3.5 w-8 rounded bg-slate-200" />
+                    </td>
+                    <td className="px-4 py-3 text-right">
                       <div className="ml-auto h-3.5 w-12 rounded bg-slate-200" />
                     </td>
                     <td className="py-3 pl-4 pr-6 text-right">
@@ -115,7 +119,7 @@ export const RankingTable = ({
                 ))
               ) : rows.length === 0 ? (
                 <tr>
-                  <td colSpan={4} className="px-6 py-8 text-center text-sm text-slate-500">
+                  <td colSpan={5} className="px-6 py-8 text-center text-sm text-slate-500">
                     No rankings match these filters.
                   </td>
                 </tr>

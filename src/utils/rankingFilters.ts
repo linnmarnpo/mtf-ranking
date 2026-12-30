@@ -5,6 +5,7 @@ import type {
   RankingFilters,
   RankingRow,
   RankingWeek,
+  WeeklyRankingRow,
 } from '../types/ranking';
 
 export function getDefaultFilters(
@@ -19,6 +20,31 @@ export function getDefaultFilters(
     rankingWeekId: weeks[0]?.id ?? null,
     search: '',
   };
+}
+
+export function addWeeklyPointDifferences(
+  rows: RankingRow[],
+  players: Player[],
+  rankings: PlayerRanking[],
+  categories: RankingCategory[],
+  weeks: RankingWeek[],
+  filters: RankingFilters
+): WeeklyRankingRow[] {
+  const selectedWeek = weeks.find((week) => week.id === filters.rankingWeekId);
+  const previousWeek = selectedWeek && weeks
+    .filter((week) => week.status === 'published' && week.week_date < selectedWeek.week_date)
+    .sort((a, b) => b.week_date.localeCompare(a.week_date))[0];
+  const previousRows = previousWeek
+    ? filterRankings(players, rankings, categories, weeks, {
+        ...filters, rankingWeekId: previousWeek.id, search: '',
+      })
+    : [];
+  const previousPoints = new Map(previousRows.map((row) => [row.player_id, row.total_points]));
+
+  return rows.map((row) => {
+    const previous = previousPoints.get(row.player_id);
+    return { ...row, pointDifference: previous === undefined ? null : row.total_points - previous };
+  });
 }
 
 function ageOnDate(birthDate: string, referenceDate: string): number | null {

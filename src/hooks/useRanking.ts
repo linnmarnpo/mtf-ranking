@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import useSWR from 'swr';
-import { filterRankings, getDefaultFilters } from '../utils/rankingFilters';
+import { addWeeklyPointDifferences, filterRankings, getDefaultFilters } from '../utils/rankingFilters';
 import {
   getPlayers,
   getPlayerRankings,
@@ -80,7 +80,10 @@ export const useRankings = () => {
     : null;
 
   const filteredRankings = useMemo(
-    () => filterRankings(players, rankings, categories, weeks, filters),
+    () => addWeeklyPointDifferences(
+      filterRankings(players, rankings, categories, weeks, filters),
+      players, rankings, categories, weeks, filters
+    ),
     [players, rankings, categories, weeks, filters]
   );
 
