@@ -15,7 +15,8 @@ export const RankingPlayerRow = ({ row, expanded, onToggle }: RankingPlayerRowPr
 
   return (
     <>
-      <tr className={expanded ? 'bg-brand/5' : 'hover:bg-brand/5'}>
+      <tr className={expanded ? 'bg-brand/5 cursor-pointer' : 'hover:bg-brand/5 cursor-pointer'}
+              onClick={() => onToggle(row.player.id)}>
         <td className="py-3 pl-6 pr-2 text-xs">{row.rank_position}</td>
         <td className="px-4 py-3">
           <div className="flex items-center gap-3 text-xs font-semibold text-ink">
